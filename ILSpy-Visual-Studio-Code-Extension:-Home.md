@@ -1,3 +1,3 @@
-[Getting Started](../Getting-started)
+[Getting Started](Getting-started)
 
-[Troubleshooting](../Troubleshooting)
+[Troubleshooting](Troubleshooting)
