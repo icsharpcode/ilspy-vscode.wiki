@@ -1,3 +1,3 @@
-[Getting Started](Getting-started.md)
+[Getting Started](../Getting-started)
 
-[Troubleshooting](Troubleshooting.md)
+[Troubleshooting](../Troubleshooting)
