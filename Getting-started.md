@@ -19,4 +19,4 @@ You can either select an assembly file present in your workspace or choose any a
 
 ![Assembly Tree](images/ilspy_vscode_assemblyTree.png)
 
-The tree view allows to explore the namespaces, members and types of the assembly. Click on an item will decompile the member on-demand and show it's C# and MSIL code in separate editor views.
+The tree view allows to explore the namespaces, members and types of the assembly. Click on an item will decompile the member on-demand and show it's C# or MSIL code in an editor view.
