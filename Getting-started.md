@@ -15,7 +15,7 @@ After successful start you will see new "ILSpy" commands in VS Code's Command Pa
 
 ![ILSpy in Command Palette](images/ilspy_vscode_commandPalette.png)
 
-You can either select an assembly file present in your workspace or choose any assembly file on your system. After selection the assembly will be shown in a new Explorer view "ILSpy Decompiled Members":
+You can either select an assembly file present in your workspace or choose any assembly file on your system. After selection the assembly will be shown in a new Explorer view "ILSpy: Assemblies":
 
 ![Assembly Tree](images/ilspy_vscode_assemblyTree.png)
 

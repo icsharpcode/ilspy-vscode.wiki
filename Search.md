@@ -4,7 +4,7 @@ Starting from release 0.14 ILSpy extension allows to search for symbols (types, 
 
 ![Search in Command Palette](images/ilspy_vscode_searchCommandPalette.png)
 
-as well as on toolbar of "ILSpy Decompiled Members" view:
+as well as on toolbar of "ILSpy: Assemblies" view:
 
 ![Search in Assembly Tree](images/ilspy_vscode_searchCommandToolbar.png)
 
