@@ -20,3 +20,19 @@ You can either select an assembly file present in your workspace or choose any a
 ![Assembly Tree](images/ilspy_vscode_assemblyTree.png)
 
 The tree view allows to explore the namespaces, members and types of the assembly. Click on an item will decompile the member on-demand and show it's C# or MSIL code in an editor view.
+
+### Choosing Output Language
+
+You may choose different output languages for decompilation output, either different generations of C#, or direct IL code.
+
+With an active decompilation view click the output language button in status bar:
+
+![Output Language Status Bar Button](images/ilspy_vscode_outputLanguageButton.png)
+
+Then a list of available languages and language generations opens. Choose the one you like, the active decompilation view updates immediately.
+
+![Output Language List](images/ilspy_vscode_outputLanguageList.png)
+
+Output language can also be changed globally in VS Code settings:
+
+![Output Language Setting](images/ilspy_vscode_outputLanguageSetting.png)
