@@ -2,4 +2,6 @@
 
 [Search](Search)
 
+[Analyze](Analyze)
+
 [Troubleshooting](Troubleshooting)

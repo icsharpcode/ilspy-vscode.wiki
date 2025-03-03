@@ -16,7 +16,7 @@ After pressing ENTER a new "ILSpy: Search Results" panel will open at the bottom
 
 ![Search results](images/ilspy_vscode_searchResults.png)
 
-Similarly to the tree you can click any entry to see the code of the symbol:
+Similarly to the assembly tree you can click any entry to see the code of the symbol:
 
 ![Decompiled search result](images/ilspy_vscode_searchResultDecompiled.png)
 
