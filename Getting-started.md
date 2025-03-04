@@ -36,3 +36,13 @@ Then a list of available languages and language generations opens. Choose the on
 Output language can also be changed globally in VS Code settings:
 
 ![Output Language Setting](images/ilspy_vscode_outputLanguageSetting.png)
+
+### Auto-loaded Dependencies in Assembly Tree
+
+When viewing assemblies and their types and members, the extension might need to load additional assemblies to properly resolve types from dependencies. This usually happens in the background, but if the *"Auto-load Dependencies"* setting is active (default), those additional dependencies are also shown in assembly tree with blue color:
+
+![Auto-load Dependencies Setting](images/ilspy_vscode_autoLoadDependenciesSetting.png)
+
+![Auto-load Assemblies in Assembly Tree](images/ilspy_vscode_autoLoadedAssemblies.png)
+
+This behavior is similar to ILSpy desktop application, apart from one detail: They are shown only temporarily and will disappear again after restart, even if the assembly list itself is persisted.
