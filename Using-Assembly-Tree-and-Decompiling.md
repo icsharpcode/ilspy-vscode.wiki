@@ -1,5 +1,3 @@
-# Assembly Tree and Decompiling
-
 ## Using the Assembly Tree
 
 After successful start you will see new "ILSpy" commands in VS Code's Command Palette (Ctrl+Shift+P):

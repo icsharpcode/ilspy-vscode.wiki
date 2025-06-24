@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Download of .NET Runtime fails with slow internet connection
 
 With default settings, the .NET Install Tool requires the download to be finished within 2 minutes. On slow internet connections that might be too short. You can increase this timeout in VS Code settings:

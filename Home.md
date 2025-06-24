@@ -1,4 +1,4 @@
-# ILSpy VS Code Extension - User Guide
+# User Guide
 
 ## Getting Started
 

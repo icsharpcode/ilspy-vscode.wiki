@@ -1,5 +1,3 @@
-# Installation
-
 Install ILSpy extension from official [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=icsharpcode.ilspy-vscode).
 
 ![Extension in Marketplace](images/installation/ilspy_vscode_marketplace.png)

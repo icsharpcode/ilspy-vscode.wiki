@@ -1,5 +1,3 @@
-## Analyzing Relationship between Symbols
-
 ILSpy extension contains the _"Analyze"_ feature, as known from ILSpy desktop application.
 
 When mouse cursor hovers a type or member in assembly tree, now a magnifier icon appears on right side:

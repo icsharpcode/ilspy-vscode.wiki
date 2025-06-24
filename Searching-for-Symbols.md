@@ -1,5 +1,3 @@
-# Searching for Symbols
-
 ILSpy extension allows to search for symbols (types, members) across all assemblies loaded in the tree. A search command is available in Command Palette
 
 ![Search in Command Palette](images/searching-for-symbols/ilspy_vscode_searchCommandPalette.png)
