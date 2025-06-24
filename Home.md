@@ -1,7 +1,13 @@
-[Getting Started](Getting-started)
+# ILSpy VS Code Extension - User Guide
 
-[Search](Search)
+## Getting Started
 
-[Analyze](Analyze)
+[Installation](Installation)
+
+[Feature Tour](Feature-Tour)
+
+## Further Information
 
 [Troubleshooting](Troubleshooting)
+
+[Feature Comparison with ILSpy Desktop](Feature-Comparison)
