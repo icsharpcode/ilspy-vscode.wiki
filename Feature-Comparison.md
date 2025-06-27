@@ -17,8 +17,7 @@ The desktop application and the VS Code extension share the same basis (like the
 |                                                                       |                                      |                                                                        |
 | Decompile namespaces, types, members to C#                            | ✅                                   | ✅                                                                     |
 | Decompile namespaces, types, members to IL                            | ✅                                   | ✅                                                                     |
-|                                                                       |                                      |                                                                        |
-| Debug in decompiled code                                              | ✅                                   | ❌                                                                     |
+|                                                                       |                                      |                                                                        |                                            | ✅                                   | ❌                                                                     |
 | Generate PDB files from assemblies                                    | ✅                                   | ❌                                                                     |
 |                                                                       |                                      |                                                                        |
 | Plugin support                                                        | ✅                                   | ❌                                                                     |
