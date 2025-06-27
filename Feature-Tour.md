@@ -3,3 +3,5 @@
 [Searching for Symbols](Searching-for-Symbols)
 
 [Analyzing Relationship between Symbols](Analyzing-Relationship-between-Symbols)
+
+[Settings](Settings)
