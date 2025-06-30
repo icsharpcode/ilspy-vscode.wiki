@@ -1,4 +1,6 @@
-[Using Assembly Tree and Decompiling Code](Using-Assembly-Tree-and-Decompiling)
+[Using the Assembly Tree](Using-the-Assembly-Tree)
+
+[Decompiling Code](Decompiling-Code)
 
 [Searching for Symbols](Searching-for-Symbols)
 
