@@ -8,7 +8,7 @@ The desktop application and the VS Code extension share the same basis (like the
 | UI                                                                    | Standalone desktop application (WPF) | Embedded into VS Code UI                                               |
 |                                                                       |                                      |                                                                        |
 | Analyze .NET assemblies (namespaces, types, members)                  | ✅                                   |   ✅                                                                   |
-| Analyze NuGet packages                                                | ✅                                   | ❌                                                                     |
+| Analyze NuGet packages                                                | ✅                                   | ✅                                                                     |
 | Analyze relations between symbols (like "Used by", "Implements" etc.) | ✅                                   | ✅                                                                     |
 | Search for symbols                                                    | ✅                                   | ✅                                                                     |
 | Analyze assembly resources                                            | ✅                                   | ❌                                                                     |
