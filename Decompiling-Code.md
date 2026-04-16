@@ -21,3 +21,13 @@ Then a list of available languages and language generations opens. Choose the on
 Output language can also be changed globally in VS Code settings:
 
 ![Output Language Setting](images/assembly-tree/ilspy_vscode_outputLanguageSetting.png)
+
+## Exporting Code to your File System
+
+You can export the code of a whole assembly as a .NET project through the assembly tree:
+
+![Export an assembly](images/assembly-tree/ilspy_vscode_exportAssembly.png)
+
+Click the "Save" button, choose a target directory on your file system and wait for the confirmation popup. Then you should see the project structure in target folder:
+
+![Exported project on file system](images/assembly-tree/ilspy_vscode_exportAssemblyResults.png)
