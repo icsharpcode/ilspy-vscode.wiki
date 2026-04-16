@@ -6,4 +6,6 @@
 
 [Analyzing Relationship between Symbols](Analyzing-Relationship-between-Symbols)
 
+[Using with VS Code Chat](Using-with-VS-Code-Chat)
+
 [Settings](Settings)
