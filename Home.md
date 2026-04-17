@@ -1,5 +1,7 @@
 # User Guide
 
+![ILSpy VS Code Extension](images/ilspy_vscode_preview.png)
+
 ## Getting Started
 
 [Installation](Installation)
